@@ -182,6 +182,31 @@ map()
 
 ---
 
+
+
+## 🎯 Key Concepts Demonstrated
+
+- MERN Stack Development
+- REST API Design
+- JWT Authentication
+- Password Hashing
+- Protected Routes
+- MongoDB Integration
+- CRUD Operations
+- State Management
+- Axios Interceptors
+- Client-Server Communication
+
+---
+
+
+
+## 👩‍💻 Author
+
+**Aqsa Shuaib**
+
+Aspiring Full Stack MERN Developer focused on building secure, scalable, and user-friendly web applications.
+
 ## 📸 Application Screenshots
 
 ### Login Page
@@ -211,31 +236,8 @@ map()
 *A potentially unsafe link has been removed*
 
 ---
+<img width="548" height="428" alt="analytics" src="https://github.com/user-attachments/assets/5cac90e7-0349-4e10-8c77-67c6ab598f51" />
 
-## 🎯 Key Concepts Demonstrated
-
-- MERN Stack Development
-- REST API Design
-- JWT Authentication
-- Password Hashing
-- Protected Routes
-- MongoDB Integration
-- CRUD Operations
-- State Management
-- Axios Interceptors
-- Client-Server Communication
-
----
-
-
-
-## 👩‍💻 Author
-
-**Aqsa Shuaib**
-
-Aspiring Full Stack MERN Developer focused on building secure, scalable, and user-friendly web applications.
-## screenshots
-<img width="491" height="475" alt="analytics3" src="https://github.com/user-attachments/assets/2662be29-9df2-4840-99bb-14554a2971f2" />
 <br/>
 <img width="491" height="475" alt="analytics3" src="https://github.com/user-attachments/assets/0b00c39e-65a4-41fc-bafa-4a21a68ae595" />
 <br/>
