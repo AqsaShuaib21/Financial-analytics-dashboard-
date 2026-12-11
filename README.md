@@ -236,9 +236,13 @@ map()
 Aspiring Full Stack MERN Developer focused on building secure, scalable, and user-friendly web applications.
 ## screenshots
 <img width="491" height="475" alt="analytics3" src="https://github.com/user-attachments/assets/2662be29-9df2-4840-99bb-14554a2971f2" />
-
+<br/>
+<img width="491" height="475" alt="analytics3" src="https://github.com/user-attachments/assets/0b00c39e-65a4-41fc-bafa-4a21a68ae595" />
+<br/>
 <img width="858" height="898" alt="analytics 2" src="https://github.com/user-attachments/assets/7a5b3708-99a6-4d7b-8012-0cde985e0c82" />
-<img width="491" height="475" alt="analytics3" src="https://github.com/user-attachments/assets/e50d89d2-18b0-474c-ba93-ade6da90a052" />
+<br/>
+
+
 
 
 
